@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jan Carlos Jiménez | Link Building Specialist & Developer</title>
-  <meta name="description" content="Link Building & Outreach Specialist focused on white-hat SEO and Full Stack Development." />
+  <title>Jan Carlos Jiménez | Customer Support (Chat) • Help Desk - Junior</title>
+  <meta name="description" content="Customer Support Specialist with 7+ years in insurance, focused on chat & email support, ticketing mindset, data accuracy, and conflict resolution." />
   <style>
     :root {
       --bg: #0f172a;
@@ -13,6 +13,8 @@
       --text-main: #e5e7eb;
       --text-dim: #94a3b8;
     }
+
+    * { box-sizing: border-box; }
 
     body {
       font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
@@ -30,51 +32,77 @@
 
     header {
       text-align: center;
-      margin-bottom: 60px;
+      margin-bottom: 40px;
     }
 
     .profile-img {
-      width: 180px;
-      height: 180px;
+      width: 170px;
+      height: 170px;
       object-fit: cover;
       border-radius: 50%;
       border: 4px solid var(--accent);
-      margin-bottom: 24px;
+      margin-bottom: 18px;
       box-shadow: 0 10px 30px rgba(0,0,0,0.5);
     }
 
     header h1 {
-      font-size: 2.5rem;
+      font-size: 2.4rem;
       margin: 0;
       letter-spacing: -0.02em;
     }
 
     header h2 {
-      font-size: 1.25rem;
+      font-size: 1.15rem;
       font-weight: 400;
       color: #93c5fd;
+      margin-top: 10px;
+      margin-bottom: 12px;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
       margin-top: 10px;
     }
 
     .badge {
       display: inline-block;
-      margin-top: 15px;
-      padding: 6px 16px;
+      padding: 6px 14px;
       border-radius: 999px;
-      background: rgba(59, 130, 246, 0.2);
+      background: rgba(59, 130, 246, 0.16);
       border: 1px solid var(--accent);
       color: #bfdbfe;
       font-size: 0.85rem;
       font-weight: 600;
+      white-space: nowrap;
     }
 
+    .contact {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 16px;
+      color: var(--text-dim);
+      font-size: 0.95rem;
+    }
+
+    .contact a {
+      color: #c7d2fe;
+      text-decoration: none;
+      border-bottom: 1px dashed rgba(199, 210, 254, 0.35);
+    }
+    .contact a:hover { border-bottom-color: rgba(199, 210, 254, 0.8); }
+
     section {
-      margin-bottom: 50px;
+      margin-bottom: 44px;
     }
 
     h3 {
-      font-size: 1.5rem;
-      margin-bottom: 20px;
+      font-size: 1.45rem;
+      margin-bottom: 18px;
       color: #fff;
       display: flex;
       align-items: center;
@@ -85,16 +113,16 @@
       flex: 1;
       height: 1px;
       background: #334155;
-      margin-left: 20px;
+      margin-left: 18px;
     }
 
     .card {
       background: var(--card-bg);
-      padding: 24px;
+      padding: 22px;
       border-radius: 12px;
       border: 1px solid #334155;
       transition: transform 0.2s ease, border-color 0.2s ease;
-      margin-bottom: 15px;
+      margin-bottom: 14px;
     }
 
     .card:hover {
@@ -102,13 +130,16 @@
       transform: translateY(-3px);
     }
 
+    .muted { color: var(--text-dim); }
+
     ul {
       list-style: none;
       padding: 0;
+      margin: 12px 0 0 0;
     }
 
     ul li {
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       padding-left: 25px;
       position: relative;
     }
@@ -123,25 +154,35 @@
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
     }
 
     .skill-tag {
       background: #020617;
-      padding: 12px;
-      border-radius: 8px;
+      padding: 12px 12px;
+      border-radius: 10px;
       text-align: center;
       border: 1px solid #1e293b;
       font-size: 0.95rem;
     }
 
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    @media (max-width: 720px) {
+      .two-col { grid-template-columns: 1fr; }
+    }
+
     .cta {
       text-align: center;
       background: linear-gradient(135deg, #1d4ed8, #2563eb);
-      padding: 50px 30px;
-      border-radius: 20px;
-      margin-top: 80px;
+      padding: 40px 26px;
+      border-radius: 18px;
+      margin-top: 60px;
+      border: 1px solid rgba(255,255,255,0.12);
     }
 
     .btn {
@@ -149,92 +190,144 @@
       margin: 10px;
       background: #020617;
       color: #fff;
-      padding: 14px 28px;
-      border-radius: 8px;
+      padding: 14px 26px;
+      border-radius: 10px;
       text-decoration: none;
-      font-weight: bold;
-      transition: opacity 0.2s;
+      font-weight: 700;
+      transition: opacity 0.2s, transform 0.2s;
     }
 
-    .btn:hover { opacity: 0.9; }
+    .btn:hover { opacity: 0.92; transform: translateY(-1px); }
 
     footer {
       text-align: center;
-      margin-top: 60px;
-      padding-bottom: 40px;
+      margin-top: 55px;
+      padding-bottom: 34px;
       font-size: 0.85rem;
       color: var(--text-dim);
     }
   </style>
 </head>
+
 <body>
   <div class="container">
 
     <header>
-      <img src="A316566C-57E4-4FD6-9072-52737B7C5E5B.PNG" alt="Jan Carlos Jiménez Vicioso" class="profile-img" />
-      <h1>Jan Carlos Jiménez Vicioso</h1>
-      <h2>Link Building Specialist | Full Stack Developer in Training</h2>
-      <span class="badge">EST Timezone Compatible (Same as NY) · 100% Remote</span>
+      <!-- TIP: si tu imagen no carga, asegúrate que el nombre y extensión coincidan exactamente -->
+      <img src="A316566C-57E4-4FD6-9072-52737B7C5E5B.PNG" alt="Jan Carlos Jiménez" class="profile-img" />
+      <h1>Jan Carlos Jiménez</h1>
+      <h2>Customer Support Specialist | Chat Support | Help Desk - Junior</h2>
+
+      <div class="badges">
+        <span class="badge">Santo Domingo, Dominican Republic</span>
+        <span class="badge">B2 English • Spanish Native</span>
+        <span class="badge">Ticketing Mindset • Data Accuracy</span>
+      </div>
+
+      <div class="contact" aria-label="Contact information">
+        <span>📞 (829) 278-0903</span>
+        <span>✉️ <a href="mailto:jancarlo11@hotmail.com">jancarlo11@hotmail.com</a></span>
+      </div>
     </header>
 
     <main>
       <section>
-        <h3>Professional Profile</h3>
-        <p>
-          Organized professional transitioning into Technical SEO and Link Building. Currently completing a 6-month Full Stack Development bootcamp, combining technical logic with over 7 years of experience in high-volume outreach and relationship management.
-        </p>
+        <h3>Professional Summary</h3>
+        <div class="card">
+          <p style="margin:0;">
+            Customer Support professional with 7+ years of experience in the insurance industry, specializing in high-level service,
+            billing validation, and administrative processes. Strong written communication, conflict resolution, and data accuracy skills.
+            Motivated to contribute to a high-performance chat support team while continuing growth in IT support and data-driven work.
+          </p>
+          <p class="muted" style="margin:10px 0 0 0; font-size:0.95rem;">
+            (Fast learner in IT & digital tools • Microsoft Office & Google Workspace)
+          </p>
+        </div>
       </section>
 
       <section>
-        <h3>Core Skills</h3>
+        <h3>Key Skills</h3>
         <div class="grid">
-          <div class="skill-tag">Technical SEO & Outreach</div>
-          <div class="skill-tag">HTML / CSS / JavaScript</div>
-          <div class="skill-tag">CRM (Pitchbox/BuzzStream)</div>
-          <div class="skill-tag">Google Search Console</div>
-          <div class="skill-tag">White-Hat Link Acquisition</div>
-          <div class="skill-tag">B2+ Written English</div>
-        </div>
-      </section>
-
-      <section>
-        <h3>Education & Training</h3>
-        <div class="card">
-          <strong>Full Stack Web Development Bootcamp</strong>
-          <p style="margin-top: 5px; color: var(--accent);">6-Month Intensive Program (In Progress)</p>
-          <p style="font-size: 0.9rem;">Building high-performance web applications and mastering modern development frameworks.</p>
-        </div>
-        <div class="card">
-          <strong>B.S. in Systems Engineering</strong>
-          <p style="margin-top: 5px; color: var(--accent);">UTEL University (In Progress)</p>
+          <div class="skill-tag">Live Chat & Email Support</div>
+          <div class="skill-tag">Ticketing Mindset (Records & Follow-up)</div>
+          <div class="skill-tag">Problem Solving & Conflict Resolution</div>
+          <div class="skill-tag">Data Accuracy & Validation</div>
+          <div class="skill-tag">Microsoft Office</div>
+          <div class="skill-tag">Google Workspace</div>
         </div>
       </section>
 
       <section>
         <h3>Experience</h3>
         <div class="card">
-          <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap;">
+          <div style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:8px;">
             <strong>Seguros Banreservas</strong>
-            <em style="color: var(--text-dim); font-size: 0.9rem;">2018 – 2026</em>
+            <em class="muted" style="font-size:0.9rem;">July 2018 – Jan 2026</em>
           </div>
-          <p style="margin-top: 5px; color: var(--accent);">Accounts Payable Analyst / Customer Service</p>
+          <p style="margin-top:6px; color: var(--accent); font-weight:600;">
+            Customer Service Representative / Accounts Payable Analyst
+          </p>
           <ul>
-            <li>Managed high-volume professional email communication with 100% follow-up accuracy.</li>
-            <li>Audited and validated documentation ensuring data integrity across workflows.</li>
+            <li>Handled omnichannel customer support via email, chat, and ticketing-style workflows.</li>
+            <li>Registered and validated insurance claim invoices with high accuracy and attention to detail.</li>
+            <li>Audited documentation to prevent payment errors and ensure policy compliance.</li>
+            <li>Resolved customer inquiries with empathy, professionalism, and clear written communication.</li>
           </ul>
         </div>
       </section>
 
+      <section>
+        <h3>Education & Training</h3>
+        <div class="two-col">
+          <div class="card">
+            <strong>B.S. in Systems Engineering</strong>
+            <p style="margin-top: 6px; color: var(--accent); font-weight:600;">UTEL University (In progress)</p>
+          </div>
+
+          <div class="card">
+            <strong>English Language Program (B2)</strong>
+            <p style="margin-top: 6px; color: var(--accent); font-weight:600;">Academia Europea</p>
+          </div>
+
+          <div class="card">
+            <strong>Data Science Professional Certificate</strong>
+            <p style="margin-top: 6px; color: var(--accent); font-weight:600;">IBM (In progress)</p>
+          </div>
+
+          <div class="card">
+            <strong>Data Scientist Program</strong>
+            <p style="margin-top: 6px; color: var(--accent); font-weight:600;">P&V Business School (In progress)</p>
+          </div>
+
+          <div class="card" style="grid-column: 1 / -1;">
+            <strong>CRM Tools</strong>
+            <p style="margin-top: 6px; color: var(--accent); font-weight:600;">In progress</p>
+            <p class="muted" style="margin:6px 0 0 0; font-size:0.95rem;">
+              Currently strengthening CRM/ticketing workflows and digital support tooling.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h3>Languages</h3>
+        <div class="grid">
+          <div class="skill-tag">Spanish: Native</div>
+          <div class="skill-tag">English: Intermediate (B2)</div>
+        </div>
+      </section>
+
       <section class="cta">
-        <h3 style="justify-content: center; margin-bottom: 10px; color: white;">Let’s Build Authority Together</h3>
-        <p>I am looking for a long-term opportunity to contribute to a growth-driven remote team like Sure Oak.</p>
-        <a href="mailto:jancalo11188@gmail.com" class="btn">Email Me</a>
-       
+        <h3 style="justify-content:center; margin:0 0 10px 0; color:white;">Available for Chat Support (Remote)</h3>
+        <p style="margin:0; opacity:0.95;">
+          Ready to contribute immediately with strong support experience, data accuracy, and a ticketing mindset.
+        </p>
+        <a href="mailto:jancarlo11@hotmail.com" class="btn">Email Me</a>
       </section>
     </main>
 
     <footer>
-      © 2026 · Jan Carlos Jiménez Vicioso · SEO Outreach & Developer
+      © 2026 · Jan Carlos Jiménez · Customer Support (Chat) · Help Desk - Junior
     </footer>
 
   </div>
